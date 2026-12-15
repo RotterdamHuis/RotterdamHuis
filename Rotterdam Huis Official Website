@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Rotterdam Huis — hunian dengan sentuhan klasik Eropa, fasilitas keluarga, dan pilihan pembelian cash maupun KPR.">
+<title>Rotterdam Huis | European Classic Living</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#29271f;--muted:#777268;--cream:#f6f2e9;--paper:#fffdf8;--sand:#e7ddcb;--olive:#656c53;--gold:#a58b60;--line:#e8e1d5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",Arial,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.72rem;font-weight:700;color:var(--gold)}h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.13;font-weight:600;margin:0}h1{font-size:clamp(2.8rem,6vw,5.5rem);max-width:720px}h2{font-size:clamp(2rem,4vw,3.25rem)}p{color:var(--muted)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:3px;background:var(--olive);color:white;font-weight:700;font-size:.9rem;transition:.2s}.btn:hover{background:#4c5340;transform:translateY(-1px)}.btn.light{background:var(--paper);color:var(--ink)}.btn.outline{background:transparent;color:var(--ink);border:1px solid var(--sand)}
+header{position:sticky;top:0;z-index:10;background:rgba(255,253,248,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:"Playfair Display",Georgia,serif;font-size:1.45rem;letter-spacing:.03em}.brand small{display:block;font:600 .58rem "DM Sans",sans-serif;letter-spacing:.25em;color:var(--gold);margin-top:-3px}.links{display:flex;gap:25px;font-size:.86rem;color:#5f5b51}.links a:hover{color:var(--gold)}.menu{display:none}
+.hero{background:var(--cream);padding:38px 0 58px}.hero-photo{height:min(68vw,610px);min-height:390px;position:relative;overflow:hidden;background:#cfc8b9}.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}.hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,22,17,.64),rgba(20,22,17,.1) 75%);display:flex;align-items:center;padding:clamp(25px,7vw,90px);color:white}.hero-overlay p{color:#f4eee3;max-width:500px;font-size:1.05rem}.hero .eyebrow{color:#e6d3ae}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.hero-note{margin-top:18px;color:#eee5d5;font-size:.8rem}
+.section{padding:92px 0}.section.alt{background:var(--cream)}.intro{max-width:720px}.intro p{font-size:1.02rem}.split{display:grid;grid-template-columns:1fr 1fr;gap:58px;align-items:center}.split img{width:100%;height:430px;object-fit:cover}.statrow{display:flex;gap:34px;flex-wrap:wrap;margin-top:30px}.stat strong{display:block;font-family:"Playfair Display";font-size:1.65rem}.stat span{font-size:.8rem;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:35px}.card{background:white;border:1px solid var(--line)}.card img{width:100%;height:270px;object-fit:cover;display:block}.card-body{padding:24px}.card h3{font-size:1.55rem}.price{font-size:1.3rem;color:var(--olive);font-weight:700;margin:12px 0 3px}.fine{font-size:.78rem;color:var(--muted)}
+.facilities{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}.facility{background:white;border:1px solid var(--line)}.facility img{width:100%;height:175px;object-fit:cover;display:block}.facility div{padding:15px}.facility h3{font-size:1.15rem}
+.gallery{display:grid;grid-template-columns:1.35fr 1fr 1fr;grid-template-rows:220px 220px;gap:12px;margin-top:34px}.gallery img{width:100%;height:100%;object-fit:cover}.gallery img:first-child{grid-row:span 2}
+.location{background:var(--olive);color:white}.location p{color:#e6e4dc}.location .eyebrow{color:#e2cda8}.location .btn{background:var(--paper);color:var(--ink)}
+.pricebox{background:white;border:1px solid var(--line);padding:28px;margin-top:30px}.pricegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}.priceitem{background:var(--cream);padding:20px}.priceitem strong{font-family:"Playfair Display";font-size:1.65rem;display:block}.priceitem span{font-size:.82rem;color:var(--muted)}
+.included{columns:2;padding-left:20px;color:var(--muted)}.included li{margin:7px 0}.notice{font-size:.78rem;color:var(--muted);border-top:1px solid var(--line);padding-top:15px;margin-top:18px}
+.cta{background:#e9e0d1;text-align:center;padding:76px 20px}.cta p{max-width:590px;margin:15px auto 25px}
+footer{background:#292b24;color:#f7f3eb;padding:38px 0}.foot{display:flex;justify-content:space-between;gap:25px;align-items:center}.foot p{color:#c8c4b9;font-size:.82rem;margin:6px 0}
+.wa{position:fixed;right:20px;bottom:20px;z-index:20;background:#267b4b;color:white;padding:13px 18px;border-radius:30px;box-shadow:0 8px 25px #0002;font-weight:700;font-size:.88rem}
+@media(max-width:800px){.links{display:none}.menu{display:block}.split{grid-template-columns:1fr;gap:28px}.split img{height:300px}.facilities{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:180px 180px 180px}.gallery img:first-child{grid-row:span 2}.pricegrid{grid-template-columns:1fr}.section{padding:65px 0}.foot{display:block}}
+@media(max-width:520px){.wrap{width:min(100% - 30px,1160px)}.nav{height:66px}.hero{padding:18px 0 35px}.hero-photo{min-height:490px;height:74vh}.hero-overlay{background:linear-gradient(90deg,rgba(20,22,17,.72),rgba(20,22,17,.24));align-items:flex-end;padding:25px 20px 35px}.hero-actions .btn{width:100%}.cards{grid-template-columns:1fr}.card img{height:230px}.facility img{height:135px}.gallery{gap:8px;grid-template-rows:135px 135px 135px}.included{columns:1}}
+</style>
+</head>
+<body>
+<!-- EDIT WEBSITE: ganti teks langsung di file ini. Untuk mengganti foto, timpa file di folder assets dengan nama file yang sama. -->
+<header><div class="wrap nav">
+  <a class="brand" href="#home">ROTTERDAM HUIS<small>EUROPEAN CLASSIC LIVING</small></a>
+  <nav class="links"><a href="#tentang">Tentang</a><a href="#tipe">Tipe Rumah</a><a href="#fasilitas">Fasilitas</a><a href="#galeri">Galeri</a><a href="#kontak">Kontak</a></nav>
+  <a class="btn" href="#kontak">Konsultasi</a>
+</div></header>
+<main id="home">
+<section class="hero"><div class="wrap">
+  <div class="hero-photo"><img src="assets/gerbang.webp" alt="Gerbang utama Rotterdam Huis">
+  <div class="hero-overlay"><div><div class="eyebrow">A home with timeless character</div><h1>Temukan Rumah dengan Sentuhan Klasik Eropa.</h1><p>Rotterdam Huis menghadirkan hunian dengan karakter arsitektur yang elegan, lingkungan tertata, dan fasilitas untuk menemani kehidupan keluarga.</p><div class="hero-actions"><a class="btn light" href="#tipe">Jelajahi Tipe Rumah</a><a class="btn" href="#kontak">Hubungi Marketing</a></div><div class="hero-note">Pilihan rumah mulai dari Rp375 jutaan*</div></div></div></div>
+</div></section>
+
+<section class="section" id="tentang"><div class="wrap split"><div><div class="eyebrow">Tentang Rotterdam Huis</div><h2>Ruang untuk tumbuh, tempat untuk pulang.</h2><p>Rotterdam Huis memadukan inspirasi klasik Eropa dengan kebutuhan hunian masa kini. Dirancang sebagai lingkungan tempat tinggal yang nyaman, dengan ruang terbuka dan fasilitas yang mendukung aktivitas keluarga.</p><p>Temukan pilihan rumah yang dapat disesuaikan dengan kebutuhan dan rencana masa depan Anda.</p><div class="statrow"><div class="stat"><strong>Classic</strong><span>Karakter arsitektur</span></div><div class="stat"><strong>Family</strong><span>Fasilitas keluarga</span></div><div class="stat"><strong>Choice</strong><span>Pilihan tipe rumah</span></div></div></div><img src="assets/birdview.webp" alt="Tampilan kawasan Rotterdam Huis"></div></section>
+
+<section class="section alt" id="tipe"><div class="wrap"><div class="intro"><div class="eyebrow">Pilihan Hunian</div><h2>Pilih ruang yang sesuai dengan cerita Anda.</h2><p>Tersedia pilihan tipe rumah dengan harga cash dan KPR. Konsultasikan ketersediaan unit dan rincian harga terbaru kepada tim marketing.</p></div>
+<div class="cards">
+<article class="card"><img src="assets/tipe-36.webp" alt="Ilustrasi rumah tipe 36 Rotterdam Huis"><div class="card-body"><div class="eyebrow">Pilihan hunian</div><h3>Tipe 36</h3><p>Hunian fungsional untuk memulai kehidupan keluarga.</p><div class="price">Mulai Rp375.000.000</div><div class="fine">Harga cash tipe 36/72 berdasarkan daftar harga Desember 2026.</div></div></article>
+<article class="card"><img src="assets/tipe-45.webp" alt="Ilustrasi rumah tipe 45 Rotterdam Huis"><div class="card-body"><div class="eyebrow">Pilihan hunian</div><h3>Tipe 45</h3><p>Ruang lebih lapang untuk kebutuhan keluarga yang berkembang.</p><div class="price">Hubungi marketing</div><div class="fine">Harga dan ketersediaan mengikuti tipe serta unit yang dipilih.</div></div></article>
+</div>
+<div class="pricebox"><div class="eyebrow">Informasi harga</div><h3>Harga dan skema pembelian</h3><div class="pricegrid">
+<div class="priceitem"><span>Cash keras</span><strong>Mulai Rp375 juta</strong><span>Tanda jadi Rp2.000.000. Pelunasan sebesar harga cash dikurangi tanda jadi.</span></div>
+<div class="priceitem"><span>KPR</span><strong>Mulai Rp399 juta</strong><span>Tanda jadi Rp5.000.000. Uang muka 5% dikurangi tanda jadi; sisa 95% menjadi plafond KPR.</span></div>
+<div class="priceitem"><span>Simulasi BTN</span><strong>3,85%*</strong><span>Asumsi suku bunga pada daftar harga. Angsuran mengikuti tenor, hasil analisis, dan kebijakan bank.</span></div>
+</div><p class="notice">*Daftar harga berlaku Desember 2026 sampai Juni 2027 dan dapat disesuaikan berdasarkan pemberitahuan tertulis pengembang. Persetujuan KPR dan suku bunga mengikuti kebijakan bank penyedia fasilitas. Minta simulasi terbaru kepada marketing sebelum melakukan transaksi.</p></div>
+</div></section>
+
+<section class="section" id="fasilitas"><div class="wrap"><div class="intro"><div class="eyebrow">Fasilitas Kawasan</div><h2>Kenyamanan hadir dalam keseharian.</h2><p>Fasilitas yang dirancang untuk mendukung aktivitas, kebersamaan, dan kenyamanan penghuni.</p></div>
+<div class="facilities">
+<div class="facility"><img src="assets/kolam-renang.webp" alt="Kolam renang"><div><h3>Kolam Renang</h3><p class="fine">Ruang untuk bersantai dan menikmati waktu bersama.</p></div></div>
+<div class="facility"><img src="assets/playground.webp" alt="Area bermain anak"><div><h3>Playground</h3><p class="fine">Area bermain untuk aktivitas anak.</p></div></div>
+<div class="facility"><img src="assets/mushola.webp" alt="Mushola"><div><h3>Mushola</h3><p class="fine">Fasilitas ibadah di lingkungan kawasan.</p></div></div>
+<div class="facility"><img src="assets/badminton.webp" alt="Lapangan badminton"><div><h3>Lapangan Badminton</h3><p class="fine">Ruang untuk berolahraga dan beraktivitas.</p></div></div>
+</div></div></section>
+
+<section class="section alt" id="galeri"><div class="wrap"><div class="intro"><div class="eyebrow">Galeri Rotterdam Huis</div><h2>Lihat lebih dekat lingkungan hunian.</h2><p>Jelajahi suasana kawasan dan pilihan desain rumah Rotterdam Huis.</p></div>
+<div class="gallery"><img src="assets/gerbang.webp" alt="Gerbang Rotterdam Huis"><img src="assets/tipe-36.webp" alt="Rumah tipe 36"><img src="assets/tipe-45.webp" alt="Rumah tipe 45"><img src="assets/kolam-renang.webp" alt="Kolam renang"><img src="assets/birdview.webp" alt="Bird view kawasan"></div>
+</div></section>
+
+<section class="section location"><div class="wrap split"><div><div class="eyebrow">Lokasi & Akses</div><h2>Terhubung dengan kebutuhan sehari-hari.</h2><p>Rotterdam Huis memiliki keunggulan akses menuju berbagai fasilitas di sekitar kawasan, termasuk bandara, akses tol, kawasan pendidikan, pusat perbelanjaan, dan fasilitas kesehatan.</p><p>Hubungi tim marketing untuk memperoleh alamat lengkap, titik Google Maps, serta informasi jarak dan waktu tempuh.</p><a class="btn" href="#kontak">Tanyakan Lokasi</a></div><div><div class="eyebrow">Informasi pembelian</div><h2>Cash atau KPR?</h2><p>Tim marketing siap membantu menjelaskan pilihan pembayaran, ketentuan tanda jadi, uang muka, dan proses pengajuan KPR.</p></div></div></section>
+
+<section class="cta" id="kontak"><div class="eyebrow">Mulai Langkah Anda</div><h2>Temukan hunian yang tepat bersama Rotterdam Huis.</h2><p>Jadwalkan konsultasi dengan tim marketing untuk mendapatkan informasi tipe rumah, harga, ketersediaan unit, dan simulasi pembelian.</p><a class="btn" id="wa-main" href="#">Konsultasi via WhatsApp</a><p class="fine">Tim marketing Rotterdam Huis siap membantu Anda.</p></section>
+</main>
+<footer><div class="wrap foot"><div><div class="brand">ROTTERDAM HUIS</div><p>European Classic Living</p></div><div><p>Informasi resmi dan ketersediaan unit dapat berubah. Silakan konfirmasi kepada tim marketing.</p><p>© <span id="year"></span> Rotterdam Huis. All rights reserved.</p></div></div></footer>
+<a class="wa" id="wa-float" href="#" aria-label="Chat WhatsApp">WhatsApp</a>
+<script>
+// EDIT NOMOR WHATSAPP DI BAWAH: gunakan kode negara 62, tanpa tanda +, spasi, atau angka 0 di depan.
+// Contoh format: 6281234567890
+const WHATSAPP_MARKETING = "6281119899777";
+const message = encodeURIComponent("Halo Rotterdam Huis, saya ingin mendapatkan informasi mengenai tipe rumah, harga, dan ketersediaan unit.");
+const waUrl = "https://wa.me/" + WHATSAPP_MARKETING + "?text=" + message;
+document.getElementById("wa-main").href = waUrl;
+document.getElementById("wa-float").href = waUrl;
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body></html>
+ROTTERDAM HUIS — WEBSITE STARTER
+=================================
+
+ISI FOLDER
+- index.html       Halaman website. Teks, judul, dan susunan konten dapat diedit di sini.
+- assets/          Foto-foto proyek yang sudah dioptimalkan agar lebih ringan.
+
+CARA MELIHAT WEBSITE
+1. Ekstrak ZIP ke satu folder di komputer.
+2. Buka folder rotterdam_huis_website.
+3. Klik dua kali index.html. Website akan terbuka di browser.
+
+CARA MENGGANTI FOTO
+1. Buka folder assets.
+2. Ganti foto yang ingin diperbarui dengan foto baru.
+3. Gunakan nama file yang sama agar otomatis tampil:
+   gerbang.webp, birdview.webp, tipe-36.webp, tipe-45.webp,
+   kolam-renang.webp, playground.webp, mushola.webp, badminton.webp.
+4. Sebaiknya foto baru berbentuk WebP/JPG dan ukuran file dikompres.
+
+CARA MENGGANTI NOMOR WHATSAPP
+1. Buka index.html menggunakan Notepad atau editor teks.
+2. Cari WHATSAPP_MARKETING.
+3. Nomor WhatsApp marketing saat ini: 6281119899777. Jika ingin menggantinya, gunakan format kode negara 62
+   tanpa tanda +, spasi, atau angka 0 di depan.
+4. Simpan file.
+
+CARA MENGEDIT TEKS/HARGA
+- Buka index.html dengan Notepad.
+- Cari teks yang ingin diubah, edit, lalu Save.
+- Jangan menghapus tanda kutip atau tag HTML di sekitar teks.
+
+CATATAN PENTING
+- Ini adalah prototipe website statis yang dapat diedit dan dipublikasikan gratis
+  melalui layanan hosting statis gratis, misalnya GitHub Pages.
+- Ini bukan file yang dapat diimpor langsung ke Google Sites. Google Sites tidak
+  menyediakan fitur impor satu paket HTML menjadi halaman Sites. Jika tetap
+  menggunakan Google Sites, foto dan teks perlu dimasukkan ke editor Sites.
+- Tombol WhatsApp sudah terhubung ke nomor marketing 081119899777.
+- Harga pada halaman hanya menampilkan harga awal yang terbaca jelas dari daftar
+  harga yang dikirim. Tabel lengkap belum ditampilkan karena beberapa baris/kolom
+  pada teks sumber tidak sejajar dan perlu konfirmasi agar tidak salah memasangkan
+  harga, tipe, DP, atau angsuran.
+- Lokasi detail, alamat, tautan Maps, dan nomor marketing sudah dimasukkan.
