@@ -25,6 +25,65 @@ footer{background:#292b24;color:#f7f3eb;padding:38px 0}.foot{display:flex;justif
 .wa{position:fixed;right:20px;bottom:20px;z-index:20;background:#267b4b;color:white;padding:13px 18px;border-radius:30px;box-shadow:0 8px 25px #0002;font-weight:700;font-size:.88rem}
 @media(max-width:800px){.links{display:none}.menu{display:block}.split{grid-template-columns:1fr;gap:28px}.split img{height:300px}.facilities{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:180px 180px 180px}.gallery img:first-child{grid-row:span 2}.pricegrid{grid-template-columns:1fr}.section{padding:65px 0}.foot{display:block}}
 @media(max-width:520px){.wrap{width:min(100% - 30px,1160px)}.nav{height:66px}.hero{padding:18px 0 35px}.hero-photo{min-height:490px;height:74vh}.hero-overlay{background:linear-gradient(90deg,rgba(20,22,17,.72),rgba(20,22,17,.24));align-items:flex-end;padding:25px 20px 35px}.hero-actions .btn{width:100%}.cards{grid-template-columns:1fr}.card img{height:230px}.facility img{height:135px}.gallery{gap:8px;grid-template-rows:135px 135px 135px}.included{columns:1}}
+.house-features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 28px 0;
+  padding: 22px 8px;
+  border-top: 1px solid #eee8dc;
+  border-bottom: 1px solid #eee8dc;
+}
+
+.house-feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 5px;
+  color: #806b4d;
+}
+
+.feature-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+}
+
+.feature-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.house-feature strong {
+  font-size: 20px;
+  font-weight: 700;
+  color: #806b4d;
+}
+
+.house-feature small {
+  font-size: 11px;
+  color: #77736b;
+  line-height: 1.4;
+}
+
+@media (max-width: 480px) {
+  .house-features {
+    gap: 5px;
+    padding: 18px 2px;
+  }
+
+  .house-feature small {
+    font-size: 10px;
+  }
+}
+
+
+
+4. Hapus bagian klasifika
 </style>
 </head>
 <body>
