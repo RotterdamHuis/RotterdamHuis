@@ -1,0 +1,44 @@
+ROTTERDAM HUIS — WEBSITE STARTER
+=================================
+
+ISI FOLDER
+- index.html       Halaman website. Teks, judul, dan susunan konten dapat diedit di sini.
+- assets/          Foto-foto proyek yang sudah dioptimalkan agar lebih ringan.
+
+CARA MELIHAT WEBSITE
+1. Ekstrak ZIP ke satu folder di komputer.
+2. Buka folder rotterdam_huis_website.
+3. Klik dua kali index.html. Website akan terbuka di browser.
+
+CARA MENGGANTI FOTO
+1. Buka folder assets.
+2. Ganti foto yang ingin diperbarui dengan foto baru.
+3. Gunakan nama file yang sama agar otomatis tampil:
+   gerbang.webp, birdview.webp, tipe-36.webp, tipe-45.webp,
+   kolam-renang.webp, playground.webp, mushola.webp, badminton.webp.
+4. Sebaiknya foto baru berbentuk WebP/JPG dan ukuran file dikompres.
+
+CARA MENGGANTI NOMOR WHATSAPP
+1. Buka index.html menggunakan Notepad atau editor teks.
+2. Cari WHATSAPP_MARKETING.
+3. Nomor WhatsApp marketing saat ini: 6281119899777. Jika ingin menggantinya, gunakan format kode negara 62
+   tanpa tanda +, spasi, atau angka 0 di depan.
+4. Simpan file.
+
+CARA MENGEDIT TEKS/HARGA
+- Buka index.html dengan Notepad.
+- Cari teks yang ingin diubah, edit, lalu Save.
+- Jangan menghapus tanda kutip atau tag HTML di sekitar teks.
+
+CATATAN PENTING
+- Ini adalah prototipe website statis yang dapat diedit dan dipublikasikan gratis
+  melalui layanan hosting statis gratis, misalnya GitHub Pages.
+- Ini bukan file yang dapat diimpor langsung ke Google Sites. Google Sites tidak
+  menyediakan fitur impor satu paket HTML menjadi halaman Sites. Jika tetap
+  menggunakan Google Sites, foto dan teks perlu dimasukkan ke editor Sites.
+- Tombol WhatsApp sudah terhubung ke nomor marketing 081119899777.
+- Harga pada halaman hanya menampilkan harga awal yang terbaca jelas dari daftar
+  harga yang dikirim. Tabel lengkap belum ditampilkan karena beberapa baris/kolom
+  pada teks sumber tidak sejajar dan perlu konfirmasi agar tidak salah memasangkan
+  harga, tipe, DP, atau angsuran.
+- Lokasi detail, alamat, tautan Maps, dan nomor marketing sudah dimasukkan.
