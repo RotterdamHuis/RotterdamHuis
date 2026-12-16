@@ -1,12 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Rotterdam Huis — hunian dengan sentuhan klasik Eropa, fasilitas keluarga, dan pilihan pembelian cash maupun KPR.">
+<meta name="description" content="Rotterdam Huis — Standar baru hunian modern klasik Eropa di Mandai, Maros. Bebas banjir, legalitas lengkap HGB/PBG/PBB, mulai Rp375 jutaan.">
 
-<title>Rotterdam Huis | European Classic Living</title>
+<title>Rotterdam Huis | Standar Baru Hunian Modern Klasik</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,11 +14,11 @@
 <style>
 :root {
   --ink: #29271f;
-  --muted: #777268;
+  --muted: #6e695f;
   --cream: #f6f2e9;
   --paper: #fffdf8;
   --sand: #e7ddcb;
-  --olive: #656c53;
+  --olive: #565d46;
   --gold: #a58b60;
   --line: #e8e1d5;
 }
@@ -56,22 +55,24 @@ a {
   font-size: .72rem;
   font-weight: 700;
   color: var(--gold);
+  margin-bottom: 8px;
 }
 
 h1, h2, h3 {
   font-family: "Playfair Display", Georgia, serif;
-  line-height: 1.13;
+  line-height: 1.15;
   font-weight: 600;
   margin: 0;
 }
 
 h1 {
-  font-size: clamp(2.8rem, 6vw, 5.5rem);
-  max-width: 720px;
+  font-size: clamp(2.5rem, 5.5vw, 4.8rem);
+  max-width: 760px;
 }
 
 h2 {
-  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-size: clamp(1.9rem, 3.8vw, 3rem);
+  margin-bottom: 14px;
 }
 
 p {
@@ -82,17 +83,19 @@ p {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 13px 21px;
+  gap: 8px;
+  padding: 13px 22px;
   border-radius: 3px;
   background: var(--olive);
   color: white;
   font-weight: 700;
   font-size: .9rem;
-  transition: .2s;
+  transition: .2s ease;
+  cursor: pointer;
 }
 
 .btn:hover {
-  background: #4c5340;
+  background: #424835;
   transform: translateY(-1px);
 }
 
@@ -101,10 +104,23 @@ p {
   color: var(--ink);
 }
 
+.btn.light:hover {
+  background: var(--cream);
+}
+
 .btn.outline {
   background: transparent;
   color: var(--ink);
-  border: 1px solid var(--sand);
+  border: 1px solid var(--gold);
+}
+
+.btn.outline:hover {
+  background: var(--cream);
+}
+
+.btn.full {
+  width: 100%;
+  margin-top: 16px;
 }
 
 /* NAVBAR */
@@ -113,7 +129,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgba(255,253,248,.94);
+  background: rgba(255,253,248,.95);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
 }
@@ -142,8 +158,9 @@ header {
 
 .links {
   display: flex;
-  gap: 25px;
+  gap: 22px;
   font-size: .86rem;
+  font-weight: 500;
   color: #5f5b51;
 }
 
@@ -151,23 +168,20 @@ header {
   color: var(--gold);
 }
 
-.menu {
-  display: none;
-}
-
 /* HERO */
 
 .hero {
   background: var(--cream);
-  padding: 38px 0 58px;
+  padding: 34px 0 54px;
 }
 
 .hero-photo {
-  height: min(68vw, 610px);
-  min-height: 390px;
+  height: min(68vw, 620px);
+  min-height: 430px;
   position: relative;
   overflow: hidden;
   background: #cfc8b9;
+  border-radius: 4px;
 }
 
 .hero-photo img {
@@ -182,23 +196,43 @@ header {
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(20,22,17,.64),
-    rgba(20,22,17,.1) 75%
+    rgba(22,24,18,.78),
+    rgba(22,24,18,.35) 65%,
+    rgba(22,24,18,.1)
   );
   display: flex;
   align-items: center;
-  padding: clamp(25px,7vw,90px);
+  padding: clamp(25px,6vw,80px);
   color: white;
 }
 
 .hero-overlay p {
   color: #f4eee3;
-  max-width: 500px;
+  max-width: 540px;
   font-size: 1.05rem;
+  margin-top: 14px;
 }
 
 .hero .eyebrow {
   color: #e6d3ae;
+}
+
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.hero-badge {
+  background: rgba(255,253,248,.14);
+  border: 1px solid rgba(230,211,174,.4);
+  backdrop-filter: blur(4px);
+  color: #f7f2e7;
+  font-size: .78rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 2px;
 }
 
 .hero-actions {
@@ -209,15 +243,16 @@ header {
 }
 
 .hero-note {
-  margin-top: 18px;
-  color: #eee5d5;
-  font-size: .8rem;
+  margin-top: 16px;
+  color: #e6d3ae;
+  font-size: .85rem;
+  font-weight: 500;
 }
 
 /* SECTION */
 
 .section {
-  padding: 92px 0;
+  padding: 88px 0;
 }
 
 .section.alt {
@@ -225,7 +260,7 @@ header {
 }
 
 .intro {
-  max-width: 720px;
+  max-width: 740px;
 }
 
 .intro p {
@@ -235,32 +270,46 @@ header {
 .split {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 58px;
+  gap: 54px;
   align-items: center;
 }
 
 .split img {
   width: 100%;
-  height: 430px;
+  height: 450px;
   object-fit: cover;
+  border-radius: 4px;
 }
 
-.statrow {
-  display: flex;
-  gap: 34px;
-  flex-wrap: wrap;
-  margin-top: 30px;
+/* KEUNGGULAN GRID */
+
+.usp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 46px;
 }
 
-.stat strong {
+.usp-item {
+  background: white;
+  border: 1px solid var(--line);
+  padding: 22px;
+  border-radius: 3px;
+}
+
+.usp-item strong {
   display: block;
-  font-family: "Playfair Display";
-  font-size: 1.65rem;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.15rem;
+  color: var(--ink);
+  margin-bottom: 6px;
 }
 
-.stat span {
-  font-size: .8rem;
+.usp-item span {
+  font-size: .88rem;
   color: var(--muted);
+  display: block;
+  line-height: 1.5;
 }
 
 /* KARTU TIPE RUMAH */
@@ -268,7 +317,7 @@ header {
 .cards {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 22px;
+  gap: 24px;
   margin-top: 35px;
 }
 
@@ -276,43 +325,57 @@ header {
   background: white;
   border: 1px solid var(--line);
   min-width: 0;
+  display: flex;
+  flex-direction: column;
 }
 
 .card > img {
   width: 100%;
-  height: 270px;
+  height: 280px;
   object-fit: cover;
   display: block;
 }
 
 .card-body {
-  padding: 24px;
+  padding: 26px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
 }
 
 .card h3 {
-  font-size: 1.55rem;
+  font-size: 1.6rem;
 }
 
 .card-body > p {
   margin: 10px 0;
 }
 
+.lot-variants {
+  background: var(--cream);
+  padding: 10px 14px;
+  font-size: .82rem;
+  color: var(--ink);
+  border-left: 3px solid var(--gold);
+  margin: 10px 0;
+}
+
 /* IKON FASILITAS RUMAH */
 
 .house-features {
-  display: grid !important;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   align-items: center;
   gap: 8px;
-  margin: 20px 0;
-  padding: 17px 4px;
+  margin: 18px 0;
+  padding: 16px 4px;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
 
 .house-feature {
-  display: flex !important;
-  flex-direction: column !important;
+  display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
@@ -322,19 +385,16 @@ header {
 }
 
 .feature-icon {
-  width: 30px !important;
-  height: 30px !important;
-  display: flex !important;
+  width: 30px;
+  height: 30px;
+  display: flex;
   align-items: center;
   justify-content: center;
 }
 
 .house-feature .feature-icon svg {
-  width: 27px !important;
-  height: 27px !important;
-  min-width: 27px !important;
-  max-width: 27px !important;
-  height: 27px !important;
+  width: 26px;
+  height: 26px;
   display: block;
   stroke: var(--gold);
   stroke-width: 1.7;
@@ -348,21 +408,64 @@ header {
 }
 
 .house-feature small {
-  font-size: 10px;
+  font-size: 11px;
   line-height: 1.3;
   color: var(--muted);
 }
 
 .price {
-  font-size: 1.3rem;
+  font-size: 1.35rem;
   color: var(--olive);
   font-weight: 700;
-  margin: 12px 0 3px;
+  margin: 8px 0 3px;
 }
 
 .fine {
-  font-size: .78rem;
+  font-size: .8rem;
   color: var(--muted);
+}
+
+.card-bottom {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+/* SPESIFIKASI BANGUNAN */
+
+.spec-box {
+  background: white;
+  border: 1px solid var(--line);
+  padding: 28px;
+  margin-top: 28px;
+}
+
+.spec-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.spec-item {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+}
+
+.spec-item small {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  font-size: .7rem;
+  font-weight: 700;
+  color: var(--gold);
+  margin-bottom: 4px;
+}
+
+.spec-item strong {
+  font-size: .92rem;
+  color: var(--ink);
+  font-weight: 600;
+  display: block;
 }
 
 /* INFORMASI HARGA */
@@ -371,7 +474,7 @@ header {
   background: white;
   border: 1px solid var(--line);
   padding: 28px;
-  margin-top: 30px;
+  margin-top: 28px;
 }
 
 .pricegrid {
@@ -383,28 +486,21 @@ header {
 
 .priceitem {
   background: var(--cream);
-  padding: 20px;
+  padding: 22px;
 }
 
 .priceitem strong {
-  font-family: "Playfair Display";
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 1.65rem;
   display: block;
+  margin: 6px 0;
+  color: var(--ink);
 }
 
 .priceitem span {
-  font-size: .82rem;
+  font-size: .84rem;
   color: var(--muted);
-}
-
-.included {
-  columns: 2;
-  padding-left: 20px;
-  color: var(--muted);
-}
-
-.included li {
-  margin: 7px 0;
+  display: block;
 }
 
 .notice {
@@ -431,17 +527,18 @@ header {
 
 .facility img {
   width: 100%;
-  height: 175px;
+  height: 185px;
   object-fit: cover;
   display: block;
 }
 
 .facility div {
-  padding: 15px;
+  padding: 16px;
 }
 
 .facility h3 {
   font-size: 1.15rem;
+  margin-bottom: 4px;
 }
 
 /* GALERI */
@@ -458,6 +555,7 @@ header {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  border-radius: 2px;
 }
 
 .gallery img:first-child {
@@ -471,6 +569,10 @@ header {
   color: white;
 }
 
+.location h2 {
+  color: white;
+}
+
 .location p {
   color: #e6e4dc;
 }
@@ -479,9 +581,49 @@ header {
   color: #e2cda8;
 }
 
+.location-list {
+  list-style: none;
+  padding: 0;
+  margin: 22px 0 28px;
+  display: grid;
+  gap: 12px;
+}
+
+.location-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: rgba(255,255,255,.08);
+  padding: 12px 16px;
+  border-radius: 3px;
+  font-size: .92rem;
+  color: #f7f4ec;
+}
+
+.location-time {
+  background: #e2cda8;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: .78rem;
+  padding: 3px 8px;
+  border-radius: 2px;
+  white-space: nowrap;
+}
+
+.location-card {
+  background: rgba(255,253,248,.07);
+  border: 1px solid rgba(226,205,168,.28);
+  padding: 30px;
+  border-radius: 4px;
+}
+
 .location .btn {
   background: var(--paper);
   color: var(--ink);
+}
+
+.location .btn:hover {
+  background: var(--cream);
 }
 
 /* KONTAK */
@@ -489,12 +631,23 @@ header {
 .cta {
   background: #e9e0d1;
   text-align: center;
-  padding: 76px 20px;
+  padding: 80px 20px;
 }
 
 .cta p {
-  max-width: 590px;
-  margin: 15px auto 25px;
+  max-width: 600px;
+  margin: 15px auto 26px;
+}
+
+.contact-meta {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 24px;
+  font-size: .88rem;
+  color: var(--ink);
+  font-weight: 500;
 }
 
 /* FOOTER */
@@ -502,20 +655,31 @@ header {
 footer {
   background: #292b24;
   color: #f7f3eb;
-  padding: 38px 0;
+  padding: 44px 0;
 }
 
 .foot {
   display: flex;
   justify-content: space-between;
-  gap: 25px;
-  align-items: center;
+  gap: 28px;
+  align-items: flex-start;
 }
 
 .foot p {
   color: #c8c4b9;
-  font-size: .82rem;
+  font-size: .83rem;
   margin: 6px 0;
+  max-width: 480px;
+}
+
+.collab-badge {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: 1px solid rgba(226,205,168,.35);
+  font-size: .76rem;
+  color: #e2cda8;
+  letter-spacing: .05em;
 }
 
 /* WHATSAPP */
@@ -525,33 +689,42 @@ footer {
   right: 20px;
   bottom: 20px;
   z-index: 20;
-  background: #267b4b;
+  background: #237446;
   color: white;
-  padding: 13px 18px;
+  padding: 13px 20px;
   border-radius: 30px;
-  box-shadow: 0 8px 25px #0002;
+  box-shadow: 0 8px 25px rgba(0,0,0,.22);
   font-weight: 700;
   font-size: .88rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: .2s;
+}
+
+.wa:hover {
+  background: #1b5c37;
+  transform: translateY(-2px);
 }
 
 /* TABLET */
 
-@media(max-width:800px) {
+@media(max-width:860px) {
   .links {
     display: none;
   }
 
-  .menu {
-    display: block;
-  }
-
   .split {
     grid-template-columns: 1fr;
-    gap: 28px;
+    gap: 30px;
   }
 
   .split img {
-    height: 300px;
+    height: 320px;
+  }
+
+  .usp-grid, .spec-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .facilities {
@@ -572,11 +745,11 @@ footer {
   }
 
   .section {
-    padding: 65px 0;
+    padding: 68px 0;
   }
 
   .foot {
-    display: block;
+    flex-direction: column;
   }
 }
 
@@ -592,29 +765,29 @@ footer {
   }
 
   .hero {
-    padding: 18px 0 35px;
+    padding: 18px 0 36px;
   }
 
   .hero-photo {
-    min-height: 490px;
-    height: 74vh;
+    min-height: 520px;
+    height: auto;
   }
 
   .hero-overlay {
     background: linear-gradient(
-      90deg,
-      rgba(20,22,17,.72),
-      rgba(20,22,17,.24)
+      180deg,
+      rgba(20,22,17,.55),
+      rgba(20,22,17,.88)
     );
     align-items: flex-end;
-    padding: 25px 20px 35px;
+    padding: 32px 20px;
   }
 
   .hero-actions .btn {
     width: 100%;
   }
 
-  .cards {
+  .cards, .usp-grid, .spec-grid {
     grid-template-columns: 1fr;
   }
 
@@ -622,26 +795,13 @@ footer {
     height: 230px;
   }
 
-  .house-features {
-    gap: 4px;
-    padding: 14px 2px;
-  }
-
-  .house-feature small {
-    font-size: 10px;
-  }
-
   .facility img {
-    height: 135px;
+    height: 145px;
   }
 
   .gallery {
     gap: 8px;
     grid-template-rows: 135px 135px 135px;
-  }
-
-  .included {
-    columns: 1;
   }
 }
 </style>
@@ -660,13 +820,13 @@ footer {
 
     <nav class="links">
       <a href="#tentang">Tentang</a>
-      <a href="#tipe">Tipe Rumah</a>
+      <a href="#tipe">Tipe & Spesifikasi</a>
       <a href="#fasilitas">Fasilitas</a>
       <a href="#galeri">Galeri</a>
-      <a href="#kontak">Kontak</a>
+      <a href="#lokasi">Lokasi</a>
     </nav>
 
-    <a class="btn" href="#kontak">Konsultasi</a>
+    <a class="btn" id="wa-nav" href="#">Hubungi Marketing</a>
   </div>
 </header>
 
@@ -681,23 +841,29 @@ footer {
 
       <div class="hero-overlay">
         <div>
-          <div class="eyebrow">A home with timeless character</div>
+          <div class="eyebrow">A Home with Timeless Character</div>
 
-          <h1>Temukan Rumah dengan Sentuhan Klasik Eropa.</h1>
+          <h1>Standar Baru Hunian Modern Klasik Eropa.</h1>
 
           <p>
-            Rotterdam Huis menghadirkan hunian dengan karakter
-            arsitektur yang elegan, lingkungan tertata, dan
-            fasilitas untuk menemani kehidupan keluarga.
+            Temukan ketenangan tinggal di Mandai – Maros dengan arsitektur
+            Eropa klasik yang elegan, tata kawasan hijau yang luas, dan
+            fasilitas keluarga lengkap untuk generasi mendatang.
           </p>
 
+          <div class="hero-badges">
+            <span class="hero-badge">✓ Bebas Banjir</span>
+            <span class="hero-badge">✓ Legalitas HGB / PBG / PBB</span>
+            <span class="hero-badge">✓ One Gate & CCTV 24 Jam</span>
+          </div>
+
           <div class="hero-actions">
-            <a class="btn light" href="#tipe">Jelajahi Tipe Rumah</a>
-            <a class="btn" href="#kontak">Hubungi Marketing</a>
+            <a class="btn light" id="wa-hero" href="#">Konsultasi & Cek Unit</a>
+            <a class="btn" href="#tipe">Jelajahi Tipe Rumah</a>
           </div>
 
           <div class="hero-note">
-            Pilihan rumah mulai dari Rp375 jutaan*
+            Pilihan rumah mulai Rp375 jutaan* • Tanda jadi mulai Rp2 juta
           </div>
         </div>
       </div>
@@ -705,53 +871,73 @@ footer {
   </div>
 </section>
 
-<!-- TENTANG -->
+<!-- TENTANG & KEUNGGULAN -->
 
 <section class="section" id="tentang">
-  <div class="wrap split">
+  <div class="wrap">
+    <div class="split">
 
-    <div>
-      <div class="eyebrow">Tentang Rotterdam Huis</div>
+      <div>
+        <div class="eyebrow">Filosofi Desain</div>
 
-      <h2>Ruang untuk tumbuh, tempat untuk pulang.</h2>
+        <h2>Terinspirasi warisan masa lalu, dirancang untuk masa kini.</h2>
 
-      <p>
-        Rotterdam Huis memadukan inspirasi klasik Eropa
-        dengan kebutuhan hunian masa kini.
-        Dirancang sebagai lingkungan tempat tinggal yang nyaman,
-        dengan ruang terbuka dan fasilitas yang mendukung
-        aktivitas keluarga.
-      </p>
+        <p>
+          Rotterdam Huis menghadirkan interpretasi modern dari arsitektur Eropa
+          klasik yang elegan. Dengan proporsi harmonis, sirkulasi udara, dan
+          pencahayaan alami yang optimal, setiap rumah menjadi tempat di mana
+          keindahan dan kenyamanan bertemu.
+        </p>
 
-      <p>
-        Temukan pilihan rumah yang dapat disesuaikan
-        dengan kebutuhan dan rencana masa depan Anda.
-      </p>
-
-      <div class="statrow">
-        <div class="stat">
-          <strong>Classic</strong>
-          <span>Karakter arsitektur</span>
-        </div>
-
-        <div class="stat">
-          <strong>Family</strong>
-          <span>Fasilitas keluarga</span>
-        </div>
-
-        <div class="stat">
-          <strong>Choice</strong>
-          <span>Pilihan tipe rumah</span>
-        </div>
+        <p>
+          Dikembangkan dalam kolaborasi desain bersama <strong>Naveen Design and Build</strong>
+          untuk menghadirkan kualitas estetika dan struktur bangunan yang kokoh
+          sebagai investasi bernilai bagi keluarga Anda.
+        </p>
       </div>
+
+      <img src="birdview.webp" alt="Tampilan kawasan hijau Rotterdam Huis">
+
     </div>
 
-    <img src="birdview.webp" alt="Tampilan kawasan Rotterdam Huis">
+    <!-- 6 ALASAN MEMILIH ROTTERDAM HUIS -->
+
+    <div class="usp-grid">
+      <div class="usp-item">
+        <strong>Konsep Eropa Klasik</strong>
+        <span>Arsitektur ikonik dengan detail fasad elegan yang tak lekang oleh waktu.</span>
+      </div>
+
+      <div class="usp-item">
+        <strong>Proteksi Maksimal</strong>
+        <span>Sistem satu gerbang (One Gate System) dilengkapi CCTV 24 jam serta kawasan bebas banjir.</span>
+      </div>
+
+      <div class="usp-item">
+        <strong>Legalitas Lengkap</strong>
+        <span>Dokumen jelas dan aman dengan Sertifikat HGB, PBG, dan PBB untuk ketenangan Anda.</span>
+      </div>
+
+      <div class="usp-item">
+        <strong>Lingkungan Asri</strong>
+        <span>Tata kawasan hijau luas dengan desain tropis modern dan sirkulasi udara maksimal.</span>
+      </div>
+
+      <div class="usp-item">
+        <strong>Fasilitas Keluarga</strong>
+        <span>Dilengkapi kolam renang, lapangan badminton, playground anak, dan mushola di dalam kawasan.</span>
+      </div>
+
+      <div class="usp-item">
+        <strong>Skema Pembayaran Ringan</strong>
+        <span>Tersedia pilihan Cash Keras maupun KPR dengan DP ringan mulai 5%.</span>
+      </div>
+    </div>
 
   </div>
 </section>
 
-<!-- PILIHAN TIPE RUMAH -->
+<!-- PILIHAN TIPE RUMAH & SPESIFIKASI -->
 
 <section class="section alt" id="tipe">
   <div class="wrap">
@@ -759,12 +945,12 @@ footer {
     <div class="intro">
       <div class="eyebrow">Pilihan Hunian</div>
 
-      <h2>Pilih ruang yang sesuai dengan cerita Anda.</h2>
+      <h2>Pilih ruang yang sesuai dengan cerita keluarga Anda.</h2>
 
       <p>
-        Tersedia pilihan tipe rumah dengan harga cash dan KPR.
-        Konsultasikan ketersediaan unit dan rincian harga
-        terbaru kepada tim marketing.
+        Tersedia pilihan <strong>Unit Standar</strong> maupun <strong>Layout Optional</strong>
+        (dengan tambahan ruang keluarga) di berbagai blok kawasan (Edelweis, Jasmine,
+        Orchid, Aster, dan Tulip).
       </p>
     </div>
 
@@ -781,13 +967,18 @@ footer {
 
         <div class="card-body">
 
-          <div class="eyebrow">Pilihan Hunian</div>
+          <div class="eyebrow">Cluster Edelweis & Jasmine</div>
 
           <h3>Tipe 36</h3>
 
           <p>
-            Hunian fungsional untuk memulai kehidupan keluarga.
+            Hunian fungsional dan hangat untuk memulai kehidupan keluarga,
+            lengkap dengan taman belakang dan area cuci.
           </p>
+
+          <div class="lot-variants">
+            <strong>Pilihan Luas Tanah:</strong> 36/72, 36/81, 36/82, 36/84, hingga 36/93
+          </div>
 
           <div class="house-features">
 
@@ -831,10 +1022,12 @@ footer {
 
           </div>
 
-          <div class="price">Mulai Rp375.000.000</div>
-
-          <div class="fine">
-            Harga cash tipe 36/72 berdasarkan daftar harga Desember 2026.
+          <div class="card-bottom">
+            <div class="price">Mulai Rp375.000.000</div>
+            <div class="fine">
+              Harga cash tipe 36/72 berdasarkan daftar harga Desember 2026.
+            </div>
+            <a class="btn outline full wa-tipe36" href="#">Minta Denah & Price List Tipe 36</a>
           </div>
 
         </div>
@@ -851,14 +1044,18 @@ footer {
 
         <div class="card-body">
 
-          <div class="eyebrow">Pilihan Hunian</div>
+          <div class="eyebrow">Cluster Jasmine, Orchid, Aster & Tulip</div>
 
           <h3>Tipe 45</h3>
 
           <p>
-            Ruang lebih lapang untuk kebutuhan keluarga
-            yang berkembang.
+            Ruang lebih lapang dengan tata ruang fleksibel untuk kenyamanan
+            keluarga yang terus berkembang.
           </p>
+
+          <div class="lot-variants">
+            <strong>Pilihan Luas Tanah:</strong> 45/72, 45/104, hingga 45/114
+          </div>
 
           <div class="house-features">
 
@@ -902,15 +1099,56 @@ footer {
 
           </div>
 
-          <div class="price">Hubungi Marketing</div>
-
-          <div class="fine">
-            Harga dan ketersediaan mengikuti tipe serta unit yang dipilih.
+          <div class="card-bottom">
+            <div class="price">Hubungi Marketing</div>
+            <div class="fine">
+              Harga dan ketersediaan mengikuti tipe serta luas tanah unit yang dipilih.
+            </div>
+            <a class="btn full wa-tipe45" href="#">Cek Harga & Unit Tipe 45</a>
           </div>
 
         </div>
       </article>
 
+    </div>
+
+    <!-- SPESIFIKASI TEKNIS BANGUNAN -->
+
+    <div class="spec-box">
+      <div class="eyebrow">Kualitas Material</div>
+      <h3>Spesifikasi Teknis Bangunan</h3>
+
+      <div class="spec-grid">
+        <div class="spec-item">
+          <small>Struktur & Pondasi</small>
+          <strong>Batu Gunung, Telapak & Beton Bertulang</strong>
+        </div>
+
+        <div class="spec-item">
+          <small>Dinding Utama</small>
+          <strong>Bata Merah, Plesteran, Acian Finishing Cat</strong>
+        </div>
+
+        <div class="spec-item">
+          <small>Lantai Utama & Kamar</small>
+          <strong>Homogeneous Tile 60x60</strong>
+        </div>
+
+        <div class="spec-item">
+          <small>Atap & Rangka</small>
+          <strong>Rangka Baja Ringan, Spandek Pasir & Bitumen</strong>
+        </div>
+
+        <div class="spec-item">
+          <small>Pintu & Jendela</small>
+          <strong>Kusen Aluminium, Kaca 6mm, Pintu Engineering</strong>
+        </div>
+
+        <div class="spec-item">
+          <small>Listrik & Air Bersih</small>
+          <strong>PLN 1.300 VA & Sumur Bor + Pompa Air</strong>
+        </div>
+      </div>
     </div>
 
     <!-- INFORMASI HARGA DAN PEMBELIAN -->
@@ -979,7 +1217,7 @@ footer {
 
       <p>
         Fasilitas yang dirancang untuk mendukung aktivitas,
-        kebersamaan, dan kenyamanan penghuni.
+        kebersamaan, dan kenyamanan penghuni di dalam kawasan.
       </p>
     </div>
 
@@ -990,7 +1228,7 @@ footer {
         <div>
           <h3>Kolam Renang</h3>
           <p class="fine">
-            Ruang untuk bersantai dan menikmati waktu bersama.
+            Ruang untuk bersantai dan menikmati waktu bersama keluarga.
           </p>
         </div>
       </div>
@@ -1000,7 +1238,7 @@ footer {
         <div>
           <h3>Playground</h3>
           <p class="fine">
-            Area bermain untuk aktivitas anak.
+            Area bermain aman untuk aktivitas anak.
           </p>
         </div>
       </div>
@@ -1010,7 +1248,7 @@ footer {
         <div>
           <h3>Mushola</h3>
           <p class="fine">
-            Fasilitas ibadah di lingkungan kawasan.
+            Fasilitas ibadah nyaman di lingkungan kawasan.
           </p>
         </div>
       </div>
@@ -1020,7 +1258,7 @@ footer {
         <div>
           <h3>Lapangan Badminton</h3>
           <p class="fine">
-            Ruang untuk berolahraga dan beraktivitas.
+            Ruang terbuka untuk berolahraga dan beraktivitas.
           </p>
         </div>
       </div>
@@ -1058,39 +1296,54 @@ footer {
 
 <!-- LOKASI -->
 
-<section class="section location">
+<section class="section location" id="lokasi">
   <div class="wrap split">
 
     <div>
-      <div class="eyebrow">Lokasi & Akses</div>
+      <div class="eyebrow">Lokasi & Aksesibilitas</div>
 
-      <h2>Terhubung dengan kebutuhan sehari-hari.</h2>
-
-      <p>
-        Rotterdam Huis memiliki keunggulan akses menuju
-        berbagai fasilitas di sekitar kawasan, termasuk
-        bandara, akses tol, kawasan pendidikan,
-        pusat perbelanjaan, dan fasilitas kesehatan.
-      </p>
+      <h2>Strategis & terhubung dengan kebutuhan sehari-hari.</h2>
 
       <p>
-        Hubungi tim marketing untuk memperoleh alamat lengkap,
-        titik Google Maps, serta informasi jarak dan waktu tempuh.
+        Berlokasi di <strong>Tenrigangkae, Kec. Mandai, Kab. Maros, Sulawesi Selatan 90552</strong> —
+        dengan akses cepat menuju berbagai fasilitas penting:
       </p>
 
-      <a class="btn" href="#kontak">Tanyakan Lokasi</a>
+      <ul class="location-list">
+        <li>
+          <span class="location-time">± 5 Menit</span>
+          <span>Kawasan Pendidikan (Universitas Muslim Maros, SMAN 8 Mandai, SMA Angkasa) & Perbelanjaan (Grand Mall Maros, Pasar Batang Ase)</span>
+        </li>
+        <li>
+          <span class="location-time">± 10 Menit</span>
+          <span>Bandara Internasional Sultan Hasanuddin & Fasilitas Kesehatan (RSIA Malebu Husada, RS Otak dan Jantung Pertamina Makassar)</span>
+        </li>
+        <li>
+          <span class="location-time">± 15 Menit</span>
+          <span>Akses Jalan Tol menuju pusat Kota Makassar</span>
+        </li>
+      </ul>
+
+      <a class="btn" id="wa-lokasi" href="#">Minta Shareloc Google Maps</a>
     </div>
 
-    <div>
+    <div class="location-card">
       <div class="eyebrow">Informasi Pembelian</div>
 
       <h2>Cash atau KPR?</h2>
 
       <p>
         Tim marketing siap membantu menjelaskan pilihan
-        pembayaran, ketentuan tanda jadi, uang muka,
-        dan proses pengajuan KPR.
+        pembayaran, ketentuan tanda jadi (mulai Rp2 juta), uang muka 5%,
+        serta membantu proses pemberkasan KPR hingga akad.
       </p>
+
+      <p>
+        Jadwalkan survei lokasi sekarang untuk melihat langsung progres
+        kawasan dan memilih blok favorit Anda sebelum kehabisan.
+      </p>
+
+      <a class="btn light" id="wa-survei" href="#" style="margin-top:10px;">Jadwalkan Survei Lokasi</a>
     </div>
 
   </div>
@@ -1100,23 +1353,24 @@ footer {
 
 <section class="cta" id="kontak">
 
-  <div class="eyebrow">Mulai Langkah Anda</div>
+  <div class="eyebrow">Wujudkan Hunian Impian</div>
 
   <h2>Temukan hunian yang tepat bersama Rotterdam Huis.</h2>
 
   <p>
-    Jadwalkan konsultasi dengan tim marketing untuk mendapatkan
-    informasi tipe rumah, harga, ketersediaan unit,
-    dan simulasi pembelian.
+    Rumah bukan hanya tempat untuk tinggal, tetapi tempat untuk tumbuh,
+    berbagi, dan menciptakan kenangan berharga bersama keluarga tercinta.
   </p>
 
   <a class="btn" id="wa-main" href="#">
-    Konsultasi via WhatsApp
+    Konsultasi via WhatsApp (0811 19899 777)
   </a>
 
-  <p class="fine">
-    Tim marketing Rotterdam Huis siap membantu Anda.
-  </p>
+  <div class="contact-meta">
+    <span>📍 Tenrigangkae, Mandai, Sulawesi Selatan 90552</span>
+    <span>📸 Instagram: @rotterdamhuis</span>
+    <span>✉️ rotterdamhuis.rh@gmail.com</span>
+  </div>
 
 </section>
 
@@ -1129,18 +1383,18 @@ footer {
 
     <div>
       <div class="brand">ROTTERDAM HUIS</div>
-      <p>European Classic Living</p>
+      <p>Standar Baru dalam Hunian Modern Klasik</p>
+      <div class="collab-badge">Kolaborasi Desain: NAVEEN DESIGN AND BUILD</div>
     </div>
 
     <div>
       <p>
-        Informasi resmi dan ketersediaan unit dapat berubah.
-        Silakan konfirmasi kepada tim marketing.
+        Informasi resmi dan ketersediaan unit dapat berubah sewaktu-waktu.
+        Silakan konfirmasi daftar harga dan simulasi KPR terbaru kepada tim marketing.
       </p>
 
       <p>
-        © <span id="year"></span> Rotterdam Huis.
-        All rights reserved.
+        © <span id="year"></span> Rotterdam Huis. All rights reserved.
       </p>
     </div>
 
@@ -1150,29 +1404,42 @@ footer {
 <!-- WHATSAPP FLOATING BUTTON -->
 
 <a class="wa" id="wa-float" href="#" aria-label="Chat WhatsApp">
-  WhatsApp
+  Chat WhatsApp
 </a>
 
 <script>
-
 // NOMOR WHATSAPP MARKETING
-// Format: kode negara 62, tanpa tanda + atau angka 0 di depan.
-
 const WHATSAPP_MARKETING = "6281119899777";
 
-const message = encodeURIComponent(
-  "Halo Rotterdam Huis, saya ingin mendapatkan informasi mengenai tipe rumah, harga, dan ketersediaan unit."
+function buatLinkWA(pesan) {
+  return "https://wa.me/" + WHATSAPP_MARKETING + "?text=" + encodeURIComponent(pesan);
+}
+
+// Pesan Umum
+const pesanUmum = "Halo Rotterdam Huis, saya tertarik dan ingin mendapatkan info pricelist, brosur, serta ketersediaan unitnya.";
+document.getElementById("wa-nav").href = buatLinkWA(pesanUmum);
+document.getElementById("wa-hero").href = buatLinkWA(pesanUmum);
+document.getElementById("wa-main").href = buatLinkWA(pesanUmum);
+document.getElementById("wa-float").href = buatLinkWA(pesanUmum);
+
+// Pesan Spesifik per Tombol
+document.querySelector(".wa-tipe36").href = buatLinkWA(
+  "Halo Rotterdam Huis, boleh minta detail denah (Standar/Optional) dan simulasi harga untuk Rumah Tipe 36?"
 );
 
-const waUrl =
-  "https://wa.me/" + WHATSAPP_MARKETING + "?text=" + message;
+document.querySelector(".wa-tipe45").href = buatLinkWA(
+  "Halo Rotterdam Huis, boleh minta info harga, pilihan luas tanah, dan ketersediaan unit untuk Rumah Tipe 45?"
+);
 
-document.getElementById("wa-main").href = waUrl;
-document.getElementById("wa-float").href = waUrl;
+document.getElementById("wa-lokasi").href = buatLinkWA(
+  "Halo Rotterdam Huis, boleh kirimkan titik Google Maps lokasi perumahan di Mandai?"
+);
 
-document.getElementById("year").textContent =
-  new Date().getFullYear();
+document.getElementById("wa-survei").href = buatLinkWA(
+  "Halo Rotterdam Huis, saya ingin menjadwalkan survei lokasi. Kapan waktu yang tersedia?"
+);
 
+document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 
 </body>
